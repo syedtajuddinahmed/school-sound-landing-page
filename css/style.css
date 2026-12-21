@@ -1,0 +1,763 @@
+/* ========================================
+          Common CSS Start
+======================================== */
+:root {
+  --primary-color: #39bef8;
+  --circle-color: #8ec2f2;
+  --card-color: rgba(0, 0, 0, 0.71);
+  --white-color: #ffffff;
+  --black-color: #292b36;
+  --text-color: #252b42;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background-color: var(--white-color);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ========================================
+             Page Frame Start
+======================================== */
+.page-frame {
+  width: 100%;
+  max-width: 2629.41px;
+  margin: 0 auto;
+}
+
+/* ========================================
+              Hero Section Start
+======================================== */
+.hero {
+  width: 100%;
+  height: 1343px;
+  background-color: var(--primary-color);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-circle {
+  width: 1130.07px;
+  height: 1130.07px;
+  border-radius: 50%;
+  background-color: var(--circle-color);
+  position: absolute;
+  left: -679.87px;
+  top: 89.74px;
+}
+/* ========================================
+             Promo Card Start
+======================================== */
+.promo-card {
+  width: 1554px;
+  height: 772px;
+  background-color: var(--card-color);
+  border: 3px solid var(--white-color);
+  border-radius: 20px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 68px;
+}
+
+/* Visit Button */
+.visit-button {
+  width: 141px;
+  height: 55px;
+  background-color: #2dc071;
+  color: var(--white-color);
+  border-radius: 30.42px;
+  font-size: 27.34px;
+  font-weight: 700;
+  line-height: 26.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.brand-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 18px;
+  color: #94d2ff;
+  font-size: 61.64px;
+  font-weight: 900;
+  line-height: 120.7px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.sparkle {
+  width: 59px;
+  height: 59px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transform: translateY(-5px);
+}
+
+.sparkle img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.tagline {
+  color: var(--white-color);
+  font-size: 48.07px;
+  font-weight: 500;
+  margin-top: 32.65px;
+  line-height: 72.1px;
+}
+
+.tagline strong {
+  font-weight: 900;
+}
+
+.technology-list {
+  width: 835px;
+  height: 155.7px;
+  background-color: var(--white-color);
+  border-radius: 202.75px;
+  margin-top: 60.12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40.67px;
+}
+
+.tech-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.tech-icon-figma {
+  width: 52.53px;
+  height: 77.95px;
+}
+
+.tech-icon-html {
+  width: 76.25px;
+  height: 86.42px;
+}
+
+.tech-icon-css {
+  width: 79.64px;
+  height: 88.11px;
+}
+
+.tech-icon-bootstrap {
+  width: 88.11px;
+  height: 88.11px;
+}
+
+.tech-icon-javascript {
+  width: 86.42px;
+  height: 86.42px;
+}
+
+.tech-icon-sass {
+  width: 113.53px;
+  height: 86.42px;
+}
+
+.technology-list span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.technology-list img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ========================================
+              Footer Start
+======================================== */
+.footer {
+  width: 100%;
+  min-height: 493px;
+  background-color: var(--white-color);
+  padding: 78px 65px 0px;
+  display: grid;
+  grid-template-columns: 900px 1fr 120px;
+  column-gap: 25px;
+  align-items: start;
+  color: var(--black-color);
+}
+
+.footer h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 41.2px;
+  margin-bottom: 56px;
+}
+
+.footer p {
+  font-size: 34.91px;
+  font-weight: 400;
+  line-height: 41.2px;
+}
+
+.footer p strong {
+  font-weight: 700;
+}
+
+.footer p a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+/* Resources */
+.resources {
+  width: 100%;
+}
+
+.resources p {
+  line-height: 41.2px;
+}
+
+/* Contact */
+.contact {
+  width: 100%;
+}
+
+.contact h2 {
+  margin-top: 59px;
+  margin-bottom: 56px;
+}
+
+.contact p {
+  margin-bottom: 50px;
+}
+
+/* Footer Logo */
+.footer-mark {
+  width: 99px;
+  height: 99px;
+  display: block;
+}
+
+.footer-mark img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ========================================
+        Responsive CSS Start
+======================================== */
+
+/* ========================================
+       Laptop: 1025px - 1920px
+======================================== */
+@media (max-width: 1920px) and (min-width: 1025px) {
+  .hero {
+    height: 51.08vw;
+  }
+
+  .hero-circle {
+    width: 43vw;
+    height: 43vw;
+    left: -25.86vw;
+    top: 3.41vw;
+  }
+
+  .promo-card {
+    width: 59.11vw;
+    height: 29.33vw;
+    border-width: 0.114vw;
+    border-radius: 0.76vw;
+    padding-top: 2.59vw;
+  }
+
+  .visit-button {
+    width: 5.36vw;
+    height: 2.09vw;
+    font-size: 1.04vw;
+    line-height: 1;
+  }
+
+  .brand-link {
+    gap: 0.3vw;
+    margin-top: 0.68vw;
+    font-size: 2.34vw;
+    line-height: 4.59vw;
+  }
+
+  .sparkle {
+    width: 2.24vw;
+    height: 2.24vw;
+  }
+
+  .tagline {
+    font-size: 1.83vw;
+    margin-top: 1.24vw;
+    line-height: 2.74vw;
+  }
+
+  .technology-list {
+    width: 31.76vw;
+    height: 5.92vw;
+    border-radius: 7.71vw;
+    margin-top: 2.29vw;
+    gap: 1.55vw;
+  }
+
+  .tech-icon-figma {
+    width: 2vw;
+    height: 2.97vw;
+  }
+
+  .tech-icon-html {
+    width: 2.9vw;
+    height: 3.29vw;
+  }
+
+  .tech-icon-css {
+    width: 3.03vw;
+    height: 3.35vw;
+  }
+
+  .tech-icon-bootstrap {
+    width: 3.35vw;
+    height: 3.35vw;
+  }
+
+  .tech-icon-javascript {
+    width: 3.29vw;
+    height: 3.29vw;
+  }
+
+  .tech-icon-sass {
+    width: 4.32vw;
+    height: 3.29vw;
+  }
+
+  /* Footer */
+  .footer {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 99px;
+    column-gap: 2vw;
+    padding: 3vw 2.47vw 2vw;
+  }
+
+  .footer h2 {
+    font-size: clamp(22px, 1.37vw, 36px);
+    line-height: 1.15;
+    margin-bottom: 2.13vw;
+  }
+
+  .footer p {
+    font-size: clamp(15px, 1.33vw, 34.91px);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .resources p {
+    line-height: 1.35;
+  }
+
+  .contact h2 {
+    margin-top: 2.24vw;
+    margin-bottom: 2.13vw;
+  }
+
+  .contact p {
+    margin-bottom: 1.9vw;
+  }
+
+  .footer-mark {
+    width: 100%;
+    max-width: 99px;
+    height: auto;
+    aspect-ratio: 1;
+  }
+}
+
+/* ========================================
+            Tablet: 768px - 1024px
+======================================== */
+@media (max-width: 1024px) {
+  .hero {
+    height: 650px;
+    padding: 30px;
+  }
+
+  .hero-circle {
+    width: 650px;
+    height: 650px;
+    left: -430px;
+    top: 40px;
+  }
+
+  .promo-card {
+    width: 90%;
+    max-width: 750px;
+    height: 460px;
+    padding: 40px 20px;
+    border-width: 2px;
+    border-radius: 16px;
+  }
+
+  .visit-button {
+    width: 85px;
+    height: 35px;
+    font-size: 16px;
+  }
+
+  .brand-link {
+    font-size: clamp(25px, 4vw, 36px);
+    line-height: 1.5;
+    margin-top: 15px;
+    gap: 6px;
+  }
+
+  .sparkle {
+    width: 32px;
+    height: 32px;
+    transform: translateY(-3px);
+  }
+
+  .tagline {
+    font-size: clamp(18px, 2.8vw, 25px);
+    line-height: 1.5;
+    margin-top: 22px;
+    text-align: center;
+  }
+
+  .technology-list {
+    width: 90%;
+    max-width: 500px;
+    height: 85px;
+    gap: clamp(12px, 2.5vw, 22px);
+    margin-top: 35px;
+  }
+
+  .tech-icon-figma {
+    width: 32px;
+    height: 45px;
+  }
+
+  .tech-icon-html {
+    width: 40px;
+    height: 48px;
+  }
+
+  .tech-icon-css {
+    width: 42px;
+    height: 48px;
+  }
+
+  .tech-icon-bootstrap {
+    width: 45px;
+    height: 45px;
+  }
+
+  .tech-icon-javascript {
+    width: 44px;
+    height: 44px;
+  }
+
+  .tech-icon-sass {
+    width: 55px;
+    height: 45px;
+  }
+
+  /* Footer */
+  .footer {
+    min-height: auto;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: 30px;
+    row-gap: 35px;
+    padding: 45px 35px;
+  }
+
+  .footer h2 {
+    font-size: 25px;
+    line-height: 1.3;
+    margin-bottom: 25px;
+  }
+
+  .footer p {
+    font-size: 17px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .resources p {
+    line-height: 1.6;
+  }
+
+  .contact h2 {
+    margin-top: 0;
+    margin-bottom: 25px;
+  }
+
+  .contact p {
+    margin-bottom: 25px;
+  }
+
+  .footer-mark {
+    grid-column: 1 / -1;
+    justify-self: end;
+    width: 70px;
+    height: 70px;
+  }
+}
+
+/* ========================================
+             Mobile: 481px - 767px
+======================================== */
+@media (max-width: 767px) {
+  .hero {
+    height: 550px;
+    padding: 20px;
+  }
+
+  .hero-circle {
+    width: 450px;
+    height: 450px;
+    left: -310px;
+    top: 50px;
+  }
+
+  .promo-card {
+    width: 100%;
+    max-width: 550px;
+    height: 390px;
+    padding: 35px 12px;
+    border-radius: 14px;
+  }
+
+  .visit-button {
+    width: 70px;
+    height: 30px;
+    font-size: 13px;
+  }
+
+  .brand-link {
+    font-size: clamp(20px, 4.5vw, 30px);
+    line-height: 1.5;
+    margin-top: 15px;
+    gap: 5px;
+  }
+
+  .sparkle {
+    width: 26px;
+    height: 26px;
+  }
+
+  .tagline {
+    font-size: clamp(15px, 2.8vw, 19px);
+    line-height: 1.6;
+    margin-top: 18px;
+    text-align: center;
+  }
+
+  .technology-list {
+    width: 100%;
+    max-width: 380px;
+    height: 72px;
+    gap: clamp(8px, 2vw, 14px);
+    margin-top: 28px;
+  }
+
+  .tech-icon-figma {
+    width: 27px;
+    height: 38px;
+  }
+
+  .tech-icon-html {
+    width: 32px;
+    height: 39px;
+  }
+
+  .tech-icon-css {
+    width: 34px;
+    height: 39px;
+  }
+
+  .tech-icon-bootstrap {
+    width: 37px;
+    height: 37px;
+  }
+
+  .tech-icon-javascript {
+    width: 36px;
+    height: 36px;
+  }
+
+  .tech-icon-sass {
+    width: 45px;
+    height: 36px;
+  }
+
+  /* Footer */
+  .footer {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    padding: 35px 25px;
+  }
+
+  .footer h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+  }
+
+  .footer p {
+    font-size: 15px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+  }
+
+  .resources p {
+    line-height: 1.7;
+  }
+
+  .contact h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+  }
+
+  .contact p {
+    margin-bottom: 20px;
+  }
+
+  .footer-mark {
+    grid-column: auto;
+    justify-self: start;
+    width: 55px;
+    height: 55px;
+  }
+}
+
+/* ========================================
+          Small Mobile: 480px
+======================================== */
+@media (max-width: 480px) {
+  .hero {
+    height: 480px;
+    padding: 15px;
+  }
+
+  .hero-circle {
+    width: 350px;
+    height: 350px;
+    left: -250px;
+    top: 40px;
+  }
+
+  .promo-card {
+    height: 340px;
+    padding: 30px 10px;
+    border-radius: 12px;
+  }
+
+  .visit-button {
+    width: 62px;
+    height: 27px;
+    font-size: 12px;
+  }
+
+  .brand-link {
+    font-size: clamp(17px, 5vw, 22px);
+    line-height: 1.5;
+    margin-top: 12px;
+  }
+
+  .sparkle {
+    width: 22px;
+    height: 22px;
+  }
+
+  .tagline {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 15px;
+  }
+
+  .technology-list {
+    max-width: 310px;
+    height: 62px;
+    gap: 7px;
+    margin-top: 23px;
+  }
+
+  .tech-icon-figma {
+    width: 23px;
+    height: 32px;
+  }
+
+  .tech-icon-html {
+    width: 27px;
+    height: 33px;
+  }
+
+  .tech-icon-css {
+    width: 29px;
+    height: 33px;
+  }
+
+  .tech-icon-bootstrap {
+    width: 31px;
+    height: 31px;
+  }
+
+  .tech-icon-javascript {
+    width: 30px;
+    height: 30px;
+  }
+
+  .tech-icon-sass {
+    width: 37px;
+    height: 30px;
+  }
+
+  /* Footer */
+  .footer {
+    padding: 30px 18px;
+    gap: 25px;
+  }
+
+  .footer h2 {
+    font-size: 19px;
+    margin-bottom: 15px;
+  }
+
+  .footer p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .contact p {
+    margin-bottom: 18px;
+  }
+
+  .footer-mark {
+    width: 45px;
+    height: 45px;
+  }
+}
+
+/* ========================================
+         Responsive CSS End
+======================================== */
